@@ -1404,8 +1404,8 @@ class Soko:
             elif eleccion != 'r':  # Si no se elige repetir, salir del juego
                 print("Juego terminado.")
                 continuar_jugando = False
-                    
-            
 
-soko = Soko()
-soko.jugar()
+
+if __name__ == "__main__":
+    soko = Soko()
+    soko.jugar()
